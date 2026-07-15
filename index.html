@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Number Guessing Game</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="project1.css">
+
+</head>
+
+<body>
+
+<div class="card">
+
+<h1>🎯 Guess the Number</h1>
+
+<p>I'm thinking of a number between <b>1</b> and <b>100</b>.</p>
+
+<input type="number" id="guess" placeholder="Enter your guess">
+
+<button onclick="checkGuess()">Enter</button>
+
+<div id="message"></div>
+
+<div id="attempts"></div>
+
+<button id="restart" onclick="restartGame()">Play Again</button>
+<script src="project1.js"></script>
+</div>
+</body>
+</html>
